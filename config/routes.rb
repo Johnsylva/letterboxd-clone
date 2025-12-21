@@ -16,4 +16,5 @@ Rails.application.routes.draw do
   post "/users" => "users#create"
 
   get "/movies" => "movies#index"
+  post "movies" => "movies#create"
 end
